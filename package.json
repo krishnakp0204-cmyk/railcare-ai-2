@@ -1,18 +1,10 @@
 {
   "name": "railcare-ai",
-  "version": "2.0.0",
-  "description": "RailCare AI \u2013 emergency healthcare assistance for train passengers (IIM Kozhikode IS project, Group C4)",
-  "main": "server.js",
+  "version": "3.0.0",
   "private": true,
-  "engines": {
-    "node": ">=18"
-  },
-  "scripts": {
-    "start": "node server.js",
-    "test": "node test-triage.js"
-  },
-  "dependencies": {
-    "express": "^4.21.2",
-    "pg": "^8.13.1"
-  }
+  "description": "RailCare AI – passenger app + railway live monitor sharing one Supabase database",
+  "main": "server.js",
+  "engines": { "node": ">=18" },
+  "scripts": { "start": "node server.js" },
+  "dependencies": { "express": "^4.21.2", "pg": "^8.13.1" }
 }
